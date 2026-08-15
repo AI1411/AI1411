@@ -50,3 +50,4 @@ Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
 - [dbpilot](https://github.com/AI1411/dbpilot) - tuiでのデータベース操作
 - [fastcsv](https://github.com/AI1411/fastcsv) - Rust製の高速csvビュアー
 - [quick_viewer](https://github.com/AI1411/quick_viewer) - Rust製のcsv, markdown, pdf等の高速ファイルビュアー
+- [my_github](https://github.com/AI1411/my-github) - githubの自分のissue, PRをdesktopで閲覧できるデスクトップアプリ
