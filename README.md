@@ -1,40 +1,35 @@
 # Hi there 👋
 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00ADD8&width=650&lines=Backend+Engineer+%2F+Tech+Lead;Go+%7C+TypeScript+%7C+Rust+%7C+Zig;Building+Developer+Tools+%26+Cloud+Systems" alt="Typing SVG" />
+</p>
+
+
 Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
 
 ## Tech Stack
 
 **Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,rust" />
+  <img src="https://raw.githubusercontent.com/ziglang/logo/master/zig-mark.svg" height="48" alt="Zig" />
+</p>
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis" />
+</p>
 
 **Infrastructure**
 
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker" />
+</p>
 
 **Other**
 
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AI1411&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AI1411&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=AI1411&theme=onedark&column=7
-)](https://github.com/ryo-ma/github-profile-trophy)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+</p>
 
 ## Activity
 
