@@ -15,6 +15,7 @@ Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
   <img src="https://raw.githubusercontent.com/ziglang/logo/master/zig-mark.svg" height="48" alt="Zig" />
 </p>
 
+**Backend & Data**
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,redis" />
 </p>
