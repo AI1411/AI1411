@@ -47,3 +47,4 @@ Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
 - [fastcsv](https://github.com/AI1411/fastcsv) - Rust製の高速csvビュアー
 - [quick_viewer](https://github.com/AI1411/quick_viewer) - Rust製のcsv, markdown, pdf等の高速ファイルビュアー
 - [my_github](https://github.com/AI1411/my-github) - githubの自分のissue, PRを閲覧できるデスクトップアプリ
+- [sweeper](https://github.com/AI1411/sweeper) - 不要になった開発プロセスや使用中ポートを見つけて、安全に終了・整理できるRust製の高速CLI/TUIツール
