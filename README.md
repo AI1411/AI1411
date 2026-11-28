@@ -39,7 +39,6 @@ Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
 ## Current Projects
 
 🔧 **開発者向けツール群
-- [vitals](https://github.com/AI1411/Vitals) — システムリソースモニタ
 - [sz](https://github.com/AI1411/sz) — ディスクサイズ可視化
 - [quick_viewer](https://github.com/AI1411/quick_viewer) - Rust製のcsv, markdown, pdf等の高速ファイルビュアー
 - [sweeper](https://github.com/AI1411/sweeper) - 不要になった開発プロセスや使用中ポートを見つけて、安全に終了・整理できるRust製の高速CLI/TUIツール
