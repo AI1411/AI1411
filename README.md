@@ -38,9 +38,7 @@ Backend Engineer / Tech Lead — Go, TypeScript, Rust, Zig
 
 ## Current Projects
 
-🔧 **Zig CLI Toolkit** — 開発者向け軽量CLIツール群
-- [pp](https://github.com/AI1411/portpeek) — ポートモニタ
-- [dk](https://github.com/AI1411/dkill) — Docker クリーンアップ
+🔧 **開発者向けツール群
 - [vitals](https://github.com/AI1411/Vitals) — システムリソースモニタ
 - [sz](https://github.com/AI1411/sz) — ディスクサイズ可視化
 - [quick_viewer](https://github.com/AI1411/quick_viewer) - Rust製のcsv, markdown, pdf等の高速ファイルビュアー
